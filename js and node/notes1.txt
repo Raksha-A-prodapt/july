@@ -1,0 +1,1 @@
+revert, on process, if partial process is done, idompotency
